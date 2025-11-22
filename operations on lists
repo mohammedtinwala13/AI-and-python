@@ -1,0 +1,35 @@
+l1 = list()
+l2 = list()
+
+n = input("enter number of itms for list 1\n")
+
+print("start entering itms for list 1")
+
+for i in range(0, int(n)):
+    a = input()
+    l1.append(int(a))
+
+m = input("enter number of itms for list 2\n")
+
+print("start entering itms for list 2")
+
+for i in range(0, int(m)):
+    a = input()
+    l2.append(int(a))
+
+
+print("contens of list 1 before operations :-")
+print(l1)
+
+print("contens of list 2 before operations :-")
+print(l2)
+
+l1 = [x for x in l1 if x > 0]
+
+print("contens of list 1 after operations :-")
+print(l1)
+
+l2 = [x for x in l2 if x > 0]
+
+print("contens of list 2 after operations :-")
+print(l2)
